@@ -588,21 +588,352 @@
 // console.log(reverseStr("rahul"))
 
 // 
- let a=10;
- let b=20;
- [a,b] = [b,a];
- console.log("a=",a,"b=",b);
+ 
 
-let a=10;
-let b=20;
-let c;
-c=a;
-a=b;
-b=c;
-console.log(a,b);
+// function reverseNum(arr){
+//     let reverseNum = [];
+//     for(let i=arr.length-1; i>=0; i--){
+//        reverseNum.push(arr[i]);
+//     }
+//     return reverseNum
+// }
+// console.log(reverseNum([1,2,3,4]));
+
+// function sumNum(arr){
+//     let sum = 0;
+//     for(let i=0; i < arr.length; i++){
+//         //console.log(arr[i]);
+//         //sum =+ arr[i];
+//         sum = sum + arr[i];
+//     }
+//     return sum;
+// }
+// console.log(sumNum([1,2,3,4]))
+
+//  function existNum(arr, num){
+//     for(let i= 0; i < arr.length; i++){
+//          if(arr[i] === num){
+//              return true;
+//          }
+//      }
+//      return false;
+//  }
+//  console.log(existNum([1,2,3,4],7))
+
+// function dublicateNum(arr){
+// let uniqueArr = [];
+// for(let i=0; i<arr.length; i++){
+//     if(!uniqueArr.includes(arr[i])){
+//         uniqueArr.push(arr[i]);
+//     }
+// }
+//  return uniqueArr;
+// }
+// console.log(dublicateNum([1,1,2,3,3,3,3,45,5]))
+
+// function countEvenOddNum(num){
+//     let even = 0;
+//     let odd = 0;
+//     for(let i = 0; i < num.length; i++){
+//         //console.log(num[i])
+//         if(num[i] % 2 === 0){
+//             even++;
+//            //console.log(even,"even")
+//         }
+//         else{
+//             //console.log(odd,"odd")
+//             odd++;
+//         }
+//     }
+//     return {even, odd}
+// }
+// console.log(countEvenOddNum([8,1,3]))
+
+// function findSecondLargest(arr){
+//     let largest = -Infinity;
+//     let secondLargest = -Infinity;
+//     for(let i = 0; i < arr.length; i++){
+//         if(arr[i] > largest){
+//             secondLargest = largest; 
+//             largest = arr[i];
+//         }
+//         else if(arr[i] > secondLargest && arr[i] !== largest){
+//             secondLargest = arr[i];
+//         }
+//     }
+//     return secondLargest;
+// }
+// console.log(findSecondLargest([]))
+
+// 
+
+// function reverseArr(arr){
+//     let reversed = [];
+//     for(let i= arr.length-1; i >= 0; i--){
+//         reversed.push(arr[i]);
+//     }
+//     return reversed;
+// }
+// let arr = [1,2,3,4,5,6]
+// console.log(reverseArr(arr))
+
+// function rotateArray(arr,k){
+//     k= k % arr.length;
+//     reverse(arr,0,arr.lenght-1);
+//     reverse(arr,0,k-1);
+//     reverse(arr,k,arr.length);
+//     return arr;
+// }
+// function reverse(arr, start, end){
+//     while(start > end){
+//         [arr[start], arr[end]] = [arr[end], arr[start]];
+//         start++;
+//         end--;
+//     }
+// }
+// let arr = [1,2,3,4,5,6,7,8];
+// console.log(rotateArray(arr,3)) 
+
+// function reverseArr(arr){
+//     let reversed = [];
+//     for(let i=arr.length-1; i>=0; i--){
+//         reversed.push(arr[i]);
+//     }
+//     return reversed;
+// }
+// console.log(reverseArr([1,2,3,4,5,6]))
+
+// function reverseStr(str){
+//     let reversed = [];
+//     for(let i= str.length -1; i>=0; i--){
+//          reversed.push(str[i]);
+//         }
+//         return reversed;
+// console.log(reverseStr("nj"))
+// function reverseArrInGroup(arr,k){
+//     for(let i=0; i<arr.length; i += k){
+//         let start = i;
+//         let end = Math.min(i+k-1, arr.length-1);
+//         while(start < end){
+//             [arr[start] , arr[end]] = [arr[end] , arr[start]];
+//             start++;
+//             end--;
+//         }
+//     }
+//     return arr;
+// }
+// console.log(reverseArrInGroup([1,2,3,4,45,4],2))
+
+// console.log([] === false);
+ //console.log([] == ![]);
+//console.log([] === 0)
+
+//console.log({} == false);
+//console.log({} == !{});
+//console.log(1 + + '2'+'2')
+//console.log(1 -'3' +'2')
+//console.log(0.1 + 0.2 === 0.30000000000000004)
+// 
+
+// function sumOfNaturalNum(n){
+//     sum = 0;
+//     for(let i=0; i<=n; i++){
+//         sum = sum+i;
+//     }
+//     return sum;
+// }
+// console.log(sumOfNaturalNum(10))
 
 
+// let age = 12;
+//  age =13
+//  console.log(age);
 
+// const auther = 'rahu';
+// auther = 'sattu';
+// console.log(auther);
+// 
 
+// function findLargNum(arr){
+//     max = arr[0];
+//     min = arr[0];
+//     for(let i= 0; i<=arr.length; i++){
+//         if(max < arr[i]){
+//             max =+ arr[i]
+//             if(min > arr[i]){
+//             min =+ arr[i];
+//             }
+//         }
+//     }
+//     return max - min;
+// }
+// console.log(findLargNum([3,4,23,5]));
 
+// 
+//        class Solution {
+//     largestElement(nums) {
+//      let max = nums[0];
+//      for(let i=0; i < nums.length; i++){
+//          if(max < nums[i]){
+//             max = nums[i]
+//          }
+//      }
+//      return max
+//     }
+// }
+// const obj = new Solution();
+// console.log(obj.largestElement([3, 3, 0, 99, -40]))
 
+// class solution{
+//     secondLargest(nums){
+//         let largest = -Infinity;
+//         let secondLargest = -Infinity;
+//         for(let i=0; i < nums.length; i++){
+//               if(nums[i] > largest){
+//                 secondLargest = largest;
+//                 largest = nums[i]; 
+//               }
+//               else if(nums[i] > secondLargest && nums[i] !== largest){
+//                 secondLargest = nums[i]
+//               }
+//         }
+//           return secondLargest;
+//     }
+// }
+
+// const obj = new solution()
+// console.log(obj.secondLargest([1,3,5,6]))
+
+// function check(num){
+//   let count = 0;
+//   let n = num.length;
+//   for(let i=0; i < n.lenght; i++){
+//     if(num[i] > num[(i+1) % n]){
+//       count++;
+//     }
+//   }
+//   return count <= 1
+// }
+
+// console.log( check([3,4,5,1,2]))
+
+// function duplicateNum(nums){
+//   if(nums == 0){
+//     return 0;
+//   }
+//   let k=1;
+//   for(let i=1; i<nums.length; i++){
+//     if(nums[i] !== nums[i-1]){
+//       nums[k] = nums[i];
+//       k++;
+//     }
+//   }
+//   return k;
+// }
+// let nums = [1,1,2]
+// let k= duplicateNum(nums);
+// console.log(k)
+
+// function rotate(nums,k){
+//    k = k % nums.length;
+//   for(let i=0; i<k; i++){
+//     nums.unshift(nums.pop());
+//   }
+//   return nums;
+// }
+// console.log(rotate([1,2,3,4,5,6,7],3))
+
+// function moveZeroes(nums){
+  
+//   for(let i=0; i<nums.length; i++){
+//       if(nums[i] === 0){
+//         nums.splice(i,1)
+//         nums.push(0)
+//         i--;
+//       }
+//   } 
+//   return nums
+  
+// }
+// console.log(moveZeroes([1,2,0,1,0,1]))
+
+// class Solution {
+//     longestSubarray(nums, k) {
+//         let maxLength = 0;
+//        for(let i=0; i<nums.length; i++){
+//         let sum =0;
+//         for(let j=i; j<nums.length; j++){
+//             sum += nums[j];
+//             if(sum == k){
+//                 let length = j-i+1;
+//                 maxLength = Math.max(maxLength,length)
+//          }
+//         }
+//        }
+//        return maxLength
+//     }
+// }
+// let obj =  new Solution()
+// console.log(obj.longestSubarray( [10, 5, 2, 7, 1, 9],15))
+  
+
+// function sortColore(nums){
+//     let low = 0;
+//     let mid = 0;
+//     let high = nums.length-1;
+//     while(mid <= high){
+//         if(nums[mid] == 0){
+//             [nums[low], nums[mid]] = [nums[mid], nums[low]];
+//             low++;
+//             mid++;
+//         } else if(nums[mid] === 1){
+//             mid++;
+//         }
+//         else{
+//             [nums[mid], nums[high]] = [nums[high], nums[mid]];
+//             high--;
+//         }
+//     }
+//     return nums;
+// }
+// console.log(sortColore([2,0,2,1,1,0]))
+
+// function majorityElement(arr){
+//     let candidate = null;
+//     let count = 0;
+//     for(let num of arr){
+//         if(count === 0){
+//             candidate = num;
+//         }
+//         count += num === candidate ? 1 : -1;
+//     }
+//     return candidate;
+// }
+// console.log(majorityElement([3,2,3]))
+
+// function findPalindrome(str){
+//     for(let i=0; i<str.length / 2; i++){
+//         if(str[i] !== str[str.length -1 -i]){
+//             return false;
+//         }
+//     }
+//     return true;
+// }
+// console.log(findPalindrome('mom'))
+
+    // 
+    
+    // 
+    
+    // 
+    
+    function removeDublicateNum(nums){
+        let dublicate = [];
+        for(let i=0; i<nums.length; i++){
+            if(!dublicate.includes(nums[i])){
+              dublicate.push(nums[i])
+            }
+        }
+        return dublicate;
+    }
+    console.log(removeDublicateNum([1,2,2,3,3,4,4,5]))

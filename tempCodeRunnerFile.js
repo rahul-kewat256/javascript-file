@@ -1,7 +1,13 @@
-function reverseNumber(arr) {
-
-      for (let i = arr.length - 1; i >= 0; i--) {
-            return arr[i]
-      }
-}
-console.log(reverseNumber([1, 2, 3, 4, 5, 6, 7, 8]));
+   class Solution {
+//     largestElement(nums) {
+//      let max = nums[0];
+//      for(let i=0; i < nums.length; i++){
+//          if(max < nums[i]){
+//             max = nums[i]
+//          }
+//      }
+//      return max
+//     }
+// }
+// const obj = new Solution();
+// console.log(obj.largestElement([3, 3, 0, 99, -40]))

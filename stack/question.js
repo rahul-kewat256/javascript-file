@@ -215,22 +215,75 @@
 // console.log("one");
 // console.log("two");
 
-function generatePyramid(n){
-  for(let i=1; i<=n; i++){
-    let row = "";
-    //add space
-    for(let j=1; j<=n-i; j++){
-       row += "";
+// function countVowels(str){
+//   const vowels = "aeiouAEIOU";
+//   let count =0;
+//   for(let i=0; i<str.length;i++){
+//     if(vowels.includes(str[i])){
+//       count++;
+//     }
+//   }
+//   return count;
+// };
+// console.log(countVowels("rahul"))
+
+//console.log([]==![]);
+
+// function fn(){
+//   return;
+//   {name:'rahul'};
+// }
+// console.log(fn());
+
+// function a(b){
+//   return (c)=>{
+//     return b+c;
+//   }
+// }
+// console.log(a(2)(5))
+
+// function findeLargestNum(arr){
+//   let largest = arr[0];
+//   for(let i=0; i < arr.length; i++){
+//    if(arr[i] > largest){
+//      largest = arr[i]
+//    }
+//   }
+//    return largest;
+// }
+// console.log(findeLargestNum([3,7,2,9,5]))
+
+// function findeMinimumNum(arr){
+//   let smalest = arr[0];
+//   for(let i=0; i < arr.length; i++){
+//     if(arr[i]<smalest){
+//       smalest = arr[i];
+//     }
+//   }
+//   return smalest;
+// }
+// console.log(findeMinimumNum([2,2,3,4,5,6,6,]))
+
+// function findeReverse(arr){
+//   let revese = arr[0]
+//   for(let i=0; i<= arr.length; i++){
+//     //console.log(arr[i]);
+    
+//   }
+// }
+// findeReverse([1,2,3,4,5,5])
+
+
+function moveZeroes(nums) {
+    for (let i = 0; i < nums.length; i++) {
+        if (nums[i] === 0) {
+            nums.splice(i, 1);
+            nums.push(0);
+            i--;
+        }
     }
-    //ascending number;
-    for(let j=1; j<=i; j++){
-      row =+ j;
-    }
-    //descending number
-    for(let j=i-1; j>=1; j--){
-      row += j;
-    }
-    console.log(row);
-  }
+
+    return nums;
 }
-console.log(generatePyramid(5));
+
+console.log(moveZeroes([1,2,0,1,0,1]));

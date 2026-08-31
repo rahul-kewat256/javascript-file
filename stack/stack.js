@@ -147,6 +147,4 @@
 // myName.reverse();
 // console.log(myName);
 
-const num =[4,65,767,835,23,2321];
-const sorted = num.toSorted();
-console.log(sorted);
+

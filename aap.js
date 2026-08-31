@@ -626,3 +626,78 @@
 // }
 // const numbers=[1,2,3,4,5];
 // findPairs(numbers);
+
+// 
+
+// class solution {
+//   linearSearch(nums, target){
+//     for(let i=0; i<nums.length; i++){
+//      if(nums[i] === target){
+//        return i;
+//      }
+//     }
+//     return -1
+//   }
+// }
+// const obj = new solution();
+// console.log(obj.linearSearch([2, 4, 5,3],3))
+
+// class solution{
+//   unionArray(nums1, nums2){
+//     for(let i=0; i<nums1.length; i++){
+//       if(!nums1.includes(nums2[i])){
+//         nums1.push(nums2[i]);
+//       }
+//     }
+//     return nums1; 
+//   }
+// }
+// const obj = new solution();
+// console.log(obj.unionArray([1, 2, 3, 4, 5],[1, 2, 7]))
+
+// function missingNum(nums){
+  
+//   let n = nums.length;
+//   let expectedSum = (n*(n+1))/2;
+
+//   let actualSum = 0;
+//   for(let i=0; i<n; i++){
+//     actualSum += nums[i];
+
+//   }
+//   return expectedSum - actualSum;
+// }
+// console.log(missingNum([1,4,2]))
+
+// function findMaxConsecutiveOnse(nums){
+//   let count = 0;
+//   let maxCount =0;
+//   for(let num of nums){
+//     if(num === 1){
+//       count++
+//     }else{
+//       count = 0;
+//     }
+//     maxCount = Math.max(maxCount,count);
+//   }
+//   return maxCount;
+// }
+// console.log(findMaxConsecutiveOnse([1,1,0,0,1,1,1]))
+
+// 
+
+function longestSubarray(nums,k){
+  let maxLength = 0;
+  for(let i=0; i<nums.length; i++){
+    let sum = 0;
+    for(let j=0; j<nums.length; j++){
+      sum += nums[j];
+      if(sum == k){
+        let length = j-i+1;
+        maxLength = Math.max(maxLength, length)
+      }
+    }
+    }
+    return maxLength;
+}
+console.log(longestSubarray([1,2,3,4],10))
